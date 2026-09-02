@@ -6,7 +6,7 @@ import qr from "./assets/qr.jpg";
 export default function App() {
   const ref = useRef(null);
 
-  const link = "https://tally.so/r/obyrRX";
+  const link = "https://myattawwin.hospital/;
   const logo = qr;
   const heading = "IT Service Request (ATY)";
 
